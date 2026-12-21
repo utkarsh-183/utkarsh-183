@@ -1,34 +1,90 @@
-# Hey there! 👋 I'm a CSE Student
+<div align="center">
 
-🎓 Computer Science & Engineering Student
+# 👋 Hi, I'm Utkarsh Tiwari
 
-💻 Passionate about Programming and Problem Solving.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=CSE+Student;DSA+Enthusiast;C%2B%2B+Programmer;Learning+Python+%26+Web+Development;Always+Learning+Something+New!" />
 
-### 🚀 About Me
-- 🔭 Currently working on Data Structures and Algorithms.
-- 🌱 Learning DSA in C++, Python, JavaScript, SQL and MongoDB.
-- 🧠 Practising problems on LeetCode.
-- 🎯 Improving my development and problem-solving skills.
+</div>
 
-### 💻 Languages and Technologies
+---
 
-- C++
-- Python
-- JavaScript
-- HTML & CSS
-- MySQL
-- MongoDB
-- Git & GitHub
+## 🚀 About Me
 
-### 📊 Current Goals
-- Solve more DSA problems.
-- Build practical projects.
-- Improve my programming skills.
-- Contribute to open-source projects.
+- 🎓 Computer Science & Engineering Student
+- 💻 Passionate about programming and problem-solving.
+- 🧠 Practising Data Structures and Algorithms.
+- 🌱 Currently learning Python, JavaScript, SQL and MongoDB.
+- 🎯 Focused on improving my development skills.
+- 🏆 Active competitive programming enthusiast.
 
-### 🤝 Connect With Me
+---
 
-- 💻 GitHub: [utkarsh-183](https://github.com/utkarsh-183)
-- 💼 LinkedIn: [Utkarsh Tiwari](https://www.linkedin.com/in/utkarsh-tiwari18/)
-- 🏆 CodeChef: [one8utkarsh](https://www.codechef.com/users/one8utkarsh)
-- 🧩 LeetCode: [My LeetCode Profile](https://leetcode.com/)
+## 💻 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,mysql,mongodb,git,github,vscode" />
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=utkarsh-183&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=utkarsh-183&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/utkarsh-183/utkarsh-183/output/github-contribution-grid-snake-dark.svg" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/utkarsh-tiwari18/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://www.codechef.com/users/one8utkarsh">
+<img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef" />
+</a>
+
+<a href="https://github.com/utkarsh-183">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Keep Learning. Keep Building. Keep Growing.
+
+**Thanks for visiting my profile! 😊**
+
+</div>
