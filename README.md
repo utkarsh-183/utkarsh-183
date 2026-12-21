@@ -6,6 +6,9 @@
 
 </div>
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=utkarsh-183&label=Profile%20Views&color=blue&style=for-the-badge" />
+</div>
 ---
 
 ## 🚀 About Me
