@@ -118,23 +118,31 @@ An AI-powered platform that helps students prepare for technical interviews thro
 
 ## Let's Connect
 
-<p>
-<a href="https://www.linkedin.com/in/utkarsh-tiwari18/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://www.codechef.com/users/one8utkarsh">
-<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" />
-</a>
-
-<a href="https://github.com/utkarsh-183">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-</p>
-
----
-
 <div align="center">
+
+Have an idea, opportunity, or just want to talk tech?
+
+I'm always open to connecting with developers, sharing ideas and learning together.
+
+<br>
+
+<a href="https://www.linkedin.com/in/utkarsh-tiwari18/">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://github.com/utkarsh-183">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="https://www.codechef.com/users/one8utkarsh">
+  <img src="https://img.shields.io/badge/CodeChef-View_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
+
+<br><br>
+
+Let's learn, build and grow together!
+
+</div>
 
 *Consistency over perfection. Progress over comparison.*
 
