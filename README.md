@@ -52,6 +52,26 @@ Currently focused on strengthening my fundamentals, improving algorithmic thinki
 
 ---
 
+## Featured Projects
+
+### 1. PrepAI – AI-Powered Interview Preparation Platform
+
+An AI-powered platform that helps students prepare for technical interviews through AI-generated questions, answer evaluation and personalized feedback.
+
+**Key Features:**
+- AI-generated interview questions across multiple technical categories.
+- Three difficulty levels: Easy, Medium and Hard.
+- AI-powered answer evaluation with scores and feedback.
+- Interview history and detailed performance reports.
+- Dashboard and analytics to track progress.
+- JWT-based user authentication.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT, Google Gemini API.
+
+🔗 [View Project on GitHub](https://github.com/utkarsh-183/PrepAI)
+
+---
+
 ## Problem Solving
 
 - 350+ problems solved on LeetCode.
