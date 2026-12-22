@@ -116,11 +116,11 @@ An AI-powered platform that helps students prepare for technical interviews thro
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
-Have an idea, opportunity, or just want to talk tech?
+### Have an idea, opportunity, or just want to talk tech?
 
 I'm always open to connecting with developers, sharing ideas and learning together.
 
@@ -134,16 +134,16 @@ I'm always open to connecting with developers, sharing ideas and learning togeth
   <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
+<a href="https://leetcode.com/u/utkarsh-183/">
+  <img src="https://img.shields.io/badge/LeetCode-My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+&nbsp;
 <a href="https://www.codechef.com/users/one8utkarsh">
-  <img src="https://img.shields.io/badge/CodeChef-View_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  <img src="https://img.shields.io/badge/CodeChef-My_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
 </a>
 
 <br><br>
 
-Let's learn, build and grow together!
-
-</div>
-
-*Consistency over perfection. Progress over comparison.*
+*Let's learn, build and grow together!*
 
 </div>
