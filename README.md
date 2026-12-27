@@ -2,127 +2,189 @@
 
 # Utkarsh Tiwari
 
-### Computer Science & Engineering Student
+### Computer Science & Engineering Student | Developer | Problem Solver
 
-Building problem-solving skills, exploring technologies and learning by doing.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=Problem+Solver+%7C+C%2B%2B+Programmer;Exploring+Python+and+Web+Development;Learning+Something+New+Every+Day" alt="Typing SVG" />
+Building projects, solving problems and continuously learning new technologies.
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=utkarsh-183&label=Profile+Views&color=30363d&style=flat-square" alt="Profile views" />
-
-</div>
-
----
-
-## About Me
-
-I'm a Computer Science and Engineering student interested in programming, software development and problem-solving.
-
-Currently focused on strengthening my fundamentals, improving algorithmic thinking and exploring different areas of technology.
-
-- Practising Data Structures and Algorithms using C++.
-- Learning Python and exploring data analysis.
-- Working with JavaScript and web technologies.
-- Practising SQL and database management.
-- Exploring MongoDB and backend development.
-
----
-
-## Technical Skills
-
-**Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js" alt="Programming languages" />
-</p>
-
-**Web Technologies & Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,mysql,mongodb" alt="Web technologies and databases" />
-</p>
-
-**Development Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools" />
-</p>
-
----
-
-## Featured Projects
-
-### 1. PrepAI – AI-Powered Interview Preparation Platform
-
-An AI-powered platform that helps students prepare for technical interviews through AI-generated questions, answer evaluation and personalized feedback.
-
-**Key Features:**
-
-- AI-generated interview questions across multiple technical categories.
-- Three difficulty levels: Easy, Medium and Hard.
-- AI-powered answer evaluation with scores and feedback.
-- Interview history and detailed performance reports.
-- Dashboard and analytics to track progress.
-- JWT-based user authentication.
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT, Google Gemini API.
-
-🔗 [View Project on GitHub](https://github.com/utkarsh-183/PrepAI)
-
----
-
-## Problem Solving
-
-- 350+ problems solved on LeetCode.
-- Regular practice of Data Structures and Algorithms.
-- Focused on improving problem-solving approaches and code efficiency.
-
----
-
-## Achievements
-
-- Achieved 9.05 SGPA in the first semester.
-- Solved 350+ LeetCode problems.
-- Built PrepAI, an AI-powered interview preparation platform.
-- Consistently practising Data Structures and Algorithms.
-
----
-
-## Repositories
-
-| Repository | Description |
-|:---|:---|
-| [DSA-in-Cpp-codes](https://github.com/utkarsh-183/DSA-in-Cpp-codes) | C++ solutions and DSA practice |
-| [Python-daily-practice](https://github.com/utkarsh-183/Python-daily-practice) | Python programs and learning exercises |
-| [Web-Development](https://github.com/utkarsh-183/Web-Development) | Web development practice and experiments |
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=utkarsh-183&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Most used languages" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Python+%7C+SQL+%7C+Data+Analytics;Web+Development+%7C+Backend+Development;Learning+Something+New+Every+Day" alt="Typing SVG" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=utkarsh-183&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" />
+<a href="https://github.com/utkarsh-183">
+<img src="https://komarev.com/ghpvc/?username=utkarsh-183&label=PROFILE+VIEWS&color=58A6FF&style=for-the-badge" alt="Profile views"/>
+</a>
 
 </div>
 
 ---
 
-## Contribution Activity
+## 👨‍💻 About Me
+
+I'm a Computer Science and Engineering student at **ABES Engineering College, Ghaziabad**, passionate about programming, problem-solving and software development.
+
+I enjoy learning by building projects and exploring how different technologies work together.
+
+- 💻 Practising Data Structures and Algorithms using C++.
+- 🐍 Learning Python and exploring data analytics.
+- 🗄️ Practising SQL and database management.
+- 🌐 Exploring frontend and backend development.
+- 🚀 Building projects to strengthen my development skills.
+- 🎯 Focused on continuous learning and improving problem-solving abilities.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech)**
+
+Computer Science & Engineering  
+ABES Engineering College, Ghaziabad
+
+- First Semester SGPA: 9.05
+- Currently pursuing B.Tech.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,js" alt="Programming Languages"/>
+</p>
+
+### Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" alt="Web Development"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases"/>
+</p>
+
+### Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. PrepAI – AI-Powered Interview Preparation Platform
+
+An AI-powered interview preparation platform designed to help students practise technical interviews and improve their answering skills.
+
+**Key Features:**
+
+- AI-generated technical interview questions.
+- Multiple difficulty levels: Easy, Medium and Hard.
+- AI-powered answer evaluation and feedback.
+- User authentication using JWT.
+- Interview history and performance tracking.
+- Dashboard for monitoring preparation progress.
+
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT and Google Gemini API.
+
+<p>
+<a href="https://github.com/utkarsh-183/PrepAI">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View PrepAI"/>
+</a>
+</p>
+
+---
+
+### 2. DSA in C++
+
+A collection of C++ programs and solutions developed while learning Data Structures and Algorithms.
+
+**Topics:**
+- Arrays and Strings
+- Recursion
+- Sorting and Searching
+- Binary Trees and Binary Search Trees
+- STL and Problem Solving
+
+<a href="https://github.com/utkarsh-183/DSA-in-Cpp-codes">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="DSA Repository"/>
+</a>
+
+---
+
+### 3. Python Daily Practice
+
+A repository documenting my Python learning journey through programs, exercises and practical implementations.
+
+<a href="https://github.com/utkarsh-183/Python-daily-practice">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Repository"/>
+</a>
+
+---
+
+### 4. Web Development
+
+A collection of web development practice projects using HTML, CSS and JavaScript.
+
+<a href="https://github.com/utkarsh-183/Web-Development">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development Repository"/>
+</a>
+
+---
+
+## 🧠 Problem Solving
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/utkarsh-183/utkarsh-183/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
+<img src="https://leetcard.jacoblin.cool/utkarsh-183?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Statistics"/>
+
+<br><br>
+
+<a href="https://leetcode.com/u/utkarsh-183/">
+<img src="https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+
+<a href="https://www.codechef.com/users/one8utkarsh">
+<img src="https://img.shields.io/badge/CodeChef-Visit_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
 
 </div>
+
+- Solved 350+ problems on LeetCode.
+- Regularly practising DSA using C++.
+- Learning to optimise solutions for time and space complexity.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=utkarsh-183&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+
+<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=utkarsh-183&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Data Structures and Algorithms
+- Python for Data Analysis
+- SQL and Database Management
+- Excel for Data Analytics
+- Backend Development
+- Building practical software projects
 
 ---
 
@@ -130,30 +192,38 @@ An AI-powered platform that helps students prepare for technical interviews thro
 
 <div align="center">
 
-### Have an idea, opportunity, or just want to talk tech?
+### Have an idea, opportunity or just want to talk tech?
 
 I'm always open to connecting with developers, sharing ideas and learning together.
 
 <br>
 
 <a href="https://www.linkedin.com/in/utkarsh-tiwari18/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-&nbsp;
+
 <a href="https://github.com/utkarsh-183">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-&nbsp;
+
 <a href="https://leetcode.com/u/utkarsh-183/">
-<img src="https://img.shields.io/badge/LeetCode-My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
-&nbsp;
+
 <a href="https://www.codechef.com/users/one8utkarsh">
-<img src="https://img.shields.io/badge/CodeChef-My_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
 </a>
 
 <br><br>
 
-*Let's learn, build and grow together!*
+**Let's learn, build and grow together!**
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for visiting my profile!*
 
 </div>
