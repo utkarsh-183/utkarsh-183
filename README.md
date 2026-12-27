@@ -1,4 +1,4 @@
-<div align="center">
+\<div align="center">
 
 # Utkarsh Tiwari
 
@@ -6,17 +6,15 @@
 
 Building projects, solving problems and continuously learning new technologies.
 
-<br>
+\<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Python+%7C+SQL+%7C+Data+Analytics;Web+Development+%7C+Backend+Development;Learning+Something+New+Every+Day" alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Python+%7C+SQL+%7C+Data+Analytics;Web+Development+%7C+Backend+Development;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=C%2B%2B+%7C+Data+Structures+%26+Algorithms;Python+%7C+SQL+%7C+Data+Analytics;Web+Development+%7C+Backend+Development;Learning+Something+New+Every+Day)" alt="Typing SVG"/>
 
-<br><br>
+\<br>\<br>
 
-<a href="https://github.com/utkarsh-183">
-<img src="https://komarev.com/ghpvc/?username=utkarsh-183&label=PROFILE+VIEWS&color=58A6FF&style=for-the-badge" alt="Profile views"/>
-</a>
+\<img src="[https://komarev.com/ghpvc/?username=utkarsh-183&label=PROFILE+VIEWS&color=30363d&style=for-the-badge](https://komarev.com/ghpvc/?username=utkarsh-183\&label=PROFILE+VIEWS\&color=30363d\&style=for-the-badge)" alt="Profile Views"/>
 
-</div>
+\</div>
 
 ---
 
@@ -39,7 +37,7 @@ I enjoy learning by building projects and exploring how different technologies w
 
 **Bachelor of Technology (B.Tech)**
 
-Computer Science & Engineering  
+Computer Science & Engineering
 ABES Engineering College, Ghaziabad
 
 - First Semester SGPA: 9.05
@@ -49,29 +47,27 @@ ABES Engineering College, Ghaziabad
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js" alt="Programming Languages"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cpp,python,js](https://skillicons.dev/icons?i=cpp,python,js)" alt="Programming Languages"/>
+\</p>
 
-### Web Development
+**Web Development**
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" alt="Web Development"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express](https://skillicons.dev/icons?i=html,css,react,nodejs,express)" alt="Web Development"/>
+\</p>
 
-### Databases
+**Databases**
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" alt="Databases"/>
+\</p>
 
-### Development Tools
+**Development Tools**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools"/>
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" alt="Development Tools"/> \</p>
 
 ---
 
@@ -92,11 +88,11 @@ An AI-powered interview preparation platform designed to help students practise 
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT and Google Gemini API.
 
-<p>
-<a href="https://github.com/utkarsh-183/PrepAI">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View PrepAI"/>
-</a>
-</p>
+\<p>
+\<a href="[https://github.com/utkarsh-183/PrepAI](https://github.com/utkarsh-183/PrepAI)">
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-58A6FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="View PrepAI"/>
+\</a>
+\</p>
 
 ---
 
@@ -105,15 +101,16 @@ An AI-powered interview preparation platform designed to help students practise 
 A collection of C++ programs and solutions developed while learning Data Structures and Algorithms.
 
 **Topics:**
+
 - Arrays and Strings
 - Recursion
 - Sorting and Searching
 - Binary Trees and Binary Search Trees
 - STL and Problem Solving
 
-<a href="https://github.com/utkarsh-183/DSA-in-Cpp-codes">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="DSA Repository"/>
-</a>
+\<a href="[https://github.com/utkarsh-183/DSA-in-Cpp-codes](https://github.com/utkarsh-183/DSA-in-Cpp-codes)">
+\<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="DSA Repository"/>
+\</a>
 
 ---
 
@@ -121,9 +118,9 @@ A collection of C++ programs and solutions developed while learning Data Structu
 
 A repository documenting my Python learning journey through programs, exercises and practical implementations.
 
-<a href="https://github.com/utkarsh-183/Python-daily-practice">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Repository"/>
-</a>
+\<a href="[https://github.com/utkarsh-183/Python-daily-practice](https://github.com/utkarsh-183/Python-daily-practice)">
+\<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/VIEW_REPOSITORY-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python Repository"/>
+\</a>
 
 ---
 
@@ -131,49 +128,41 @@ A repository documenting my Python learning journey through programs, exercises 
 
 A collection of web development practice projects using HTML, CSS and JavaScript.
 
-<a href="https://github.com/utkarsh-183/Web-Development">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="Web Development Repository"/>
-</a>
+\<a href="[https://github.com/utkarsh-183/Web-Development](https://github.com/utkarsh-183/Web-Development)">
+\<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/VIEW_REPOSITORY-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="Web Development Repository"/>
+\</a>
 
 ---
 
 ## 🧠 Problem Solving
 
-<div align="center">
+\<div align="center">
 
-<img src="https://leetcard.jacoblin.cool/utkarsh-183?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Statistics"/>
+\<a href="[https://leetcode.com/u/utkarsh-183/](https://leetcode.com/u/utkarsh-183/)"> \<img src="[https://img.shields.io/badge/LeetCode-350%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-350%2B%20Problems%20Solved-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode Profile"/> \</a>
 
-<br><br>
+\<a href="[https://www.codechef.com/users/one8utkarsh](https://www.codechef.com/users/one8utkarsh)"> \<img src="[https://img.shields.io/badge/CodeChef-Visit%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Visit%20Profile-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef Profile"/> \</a>
 
-<a href="https://leetcode.com/u/utkarsh-183/">
-<img src="https://img.shields.io/badge/LeetCode-Visit_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-
-<a href="https://www.codechef.com/users/one8utkarsh">
-<img src="https://img.shields.io/badge/CodeChef-Visit_Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-</a>
-
-</div>
+\</div>
 
 - Solved 350+ problems on LeetCode.
 - Regularly practising DSA using C++.
-- Learning to optimise solutions for time and space complexity.
+- Improving problem-solving and algorithmic thinking.
 
 ---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=utkarsh-183&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=utkarsh-183&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E](https://github-readme-stats.vercel.app/api?username=utkarsh-183\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=58A6FF\&icon_color=58A6FF\&text_color=8B949E)" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E](https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-183\&layout=compact\&hide_border=true\&theme=transparent\&title_color=58A6FF\&text_color=8B949E)" alt="Most Used Languages"/>
 
-<br><br>
+\<br>\<br>
 
-<img src="https://streak-stats.demolab.com?user=utkarsh-183&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
+\<img src="[https://streak-stats.demolab.com?user=utkarsh-183&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF](https://streak-stats.demolab.com?user=utkarsh-183\&theme=transparent\&hide_border=true\&ring=58A6FF\&fire=58A6FF\&currStreakLabel=58A6FF)" alt="GitHub Contribution Streak"/>
 
-</div>
+\</div>
 
 ---
 
@@ -190,40 +179,40 @@ A collection of web development practice projects using HTML, CSS and JavaScript
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
 ### Have an idea, opportunity or just want to talk tech?
 
 I'm always open to connecting with developers, sharing ideas and learning together.
 
-<br>
+\<br>
 
-<a href="https://www.linkedin.com/in/utkarsh-tiwari18/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+\<a href="[https://www.linkedin.com/in/utkarsh-tiwari18/](https://www.linkedin.com/in/utkarsh-tiwari18/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
 
-<a href="https://github.com/utkarsh-183">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+\<a href="[https://github.com/utkarsh-183](https://github.com/utkarsh-183)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
 
-<a href="https://leetcode.com/u/utkarsh-183/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
+\<a href="[https://leetcode.com/u/utkarsh-183/](https://leetcode.com/u/utkarsh-183/)">
+\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
+\</a>
 
-<a href="https://www.codechef.com/users/one8utkarsh">
-<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-</a>
+\<a href="[https://www.codechef.com/users/one8utkarsh](https://www.codechef.com/users/one8utkarsh)">
+\<img src="[https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>
+\</a>
 
-<br><br>
+\<br>\<br>
 
 **Let's learn, build and grow together!**
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 *Thanks for visiting my profile!*
 
-</div>
+\</div>
