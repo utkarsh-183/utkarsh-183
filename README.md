@@ -9,28 +9,13 @@ Building problem-solving skills, exploring technologies and learning by doing.
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=Problem+Solver+%7C+C%2B%2B+Programmer;Exploring+Python+and+Web+Development;Learning+Something+New+Every+Day" alt="Typing SVG" />
 
 <br>
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=utkarsh-183&label=Profile+Views&color=30363d&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
-
-## About Me
-
-I'm a Computer Science and Engineering student interested in programming, software development and problem-solving.
-
-Currently focused on strengthening my fundamentals, improving algorithmic thinking and exploring different areas of technology.
-
-- Practising Data Structures and Algorithms using C++.
-- Learning Python and exploring data analysis.
-- Working with JavaScript and web technologies.
-- Practising SQL and database management.
-- Exploring MongoDB and backend development.
-
----
-
-## Technical Skills
 
 **Programming Languages**
 
@@ -51,37 +36,6 @@ Currently focused on strengthening my fundamentals, improving algorithmic thinki
 </p>
 
 ---
-
-## Featured Projects
-
-### 1. PrepAI – AI-Powered Interview Preparation Platform
-
-An AI-powered platform that helps students prepare for technical interviews through AI-generated questions, answer evaluation and personalized feedback.
-
-**Key Features:**
-
-- AI-generated interview questions across multiple technical categories.
-- Three difficulty levels: Easy, Medium and Hard.
-- AI-powered answer evaluation with scores and feedback.
-- Interview history and detailed performance reports.
-- Dashboard and analytics to track progress.
-- JWT-based user authentication.
-
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, Mongoose, JWT, Google Gemini API.
-
-🔗 [View Project on GitHub](https://github.com/utkarsh-183/PrepAI)
-
----
-
-## Problem Solving
-
-- 350+ problems solved on LeetCode.
-- Regular practice of Data Structures and Algorithms.
-- Focused on improving problem-solving approaches and code efficiency.
-
----
-
-## Achievements
 
 - Achieved 9.05 SGPA in the first semester.
 - Solved 350+ LeetCode problems.
@@ -104,9 +58,9 @@ An AI-powered platform that helps students prepare for technical interviews thro
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=utkarsh-183&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=utkarsh-183&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=utkarsh-183&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Most used languages" />
 
 <br><br>
 
@@ -144,7 +98,7 @@ I'm always open to connecting with developers, sharing ideas and learning togeth
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
-<a href="https://leetcode.com/u/utkarsh-183/">
+<a href="https://leetcode.com/u/one8utkarsh/">
 <img src="https://img.shields.io/badge/LeetCode-My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 &nbsp;
